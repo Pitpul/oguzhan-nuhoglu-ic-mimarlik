@@ -29,7 +29,7 @@ async function about(req, res) {
     meta: {
       title: `Hakkımızda | ${site.name}`,
       description:
-        'Oğuzhan Nuhoğlu İç Mimarlık stüdyo felsefesi, tasarım ilkeleri ve çalışma yöntemi. Mekânı ışığın, dokunun ve insan deneyiminin ahengi olarak ele alıyoruz.',
+        'Oğuzhan Nuhoğlu Mimarlık stüdyo felsefesi, tasarım ilkeleri ve çalışma yöntemi. Mekânı ışığın, dokunun ve insan deneyiminin ahengi olarak ele alıyoruz.',
       path: '/hakkimizda',
       image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&h=630&q=80'
     },

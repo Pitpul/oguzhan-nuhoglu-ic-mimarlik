@@ -1,6 +1,6 @@
-# Oğuzhan Nuhoğlu İç Mimarlık — Full-Stack Web Uygulaması & Mini CRM
+# Oğuzhan Nuhoğlu Mimarlık — Full-Stack Web Uygulaması & Mini CRM
 
-**Oğuzhan Nuhoğlu İç Mimarlık** (Nişantaşı & Bodrum) için geliştirilmiş; kurumsal vitrin web sitesi, dinamik proje portfolyosu ve şifreli **İç Mimar Yönetim Paneli / Mini CRM** sisteminden oluşan tam yığın (Full-Stack) web uygulamasıdır.
+**Oğuzhan Nuhoğlu Mimarlık** (Nişantaşı & Bodrum) için geliştirilmiş; kurumsal vitrin web sitesi, dinamik proje portfolyosu ve şifreli **İç Mimar Yönetim Paneli / Mini CRM** sisteminden oluşan tam yığın (Full-Stack) web uygulamasıdır.
 
 ---
 

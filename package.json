@@ -1,7 +1,7 @@
 {
   "name": "oguzhan-nuhoglu-ic-mimarlik",
   "version": "1.0.0",
-  "description": "Oğuzhan Nuhoğlu İç Mimarlık - Kurumsal web sitesi, portfolyo yönetimi ve mini CRM (Node.js, Express, EJS, PostgreSQL)",
+  "description": "Oğuzhan Nuhoğlu Mimarlık - Kurumsal web sitesi, portfolyo yönetimi ve mini CRM (Node.js, Express, EJS, PostgreSQL)",
   "main": "server.js",
   "private": true,
   "engines": {
