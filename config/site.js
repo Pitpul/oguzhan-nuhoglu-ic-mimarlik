@@ -5,9 +5,9 @@
 const config = require('./env');
 
 const site = {
-  name: 'Oğuzhan Nuhoğlu İç Mimarlık',
+  name: 'Oğuzhan Nuhoğlu Mimarlık',
   shortName: 'Oğuzhan Nuhoğlu',
-  subtitle: 'İç Mimarlık',
+  subtitle: 'Mimarlık',
   tagline: 'Lüks Yaşam Alanları & Mimari Sanat',
   logo: '/media/logo.jpg',
   favicon: '/media/favicon.png',
